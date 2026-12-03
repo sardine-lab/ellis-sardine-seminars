@@ -4,7 +4,7 @@ const SEMINARS = [
     speaker: "Moreno La Quatra",
     speaker_url: "https://mlaquatra.me/",
     affiliation: "Kore University of Enna",
-    title: "TBD",
+    title: "Acoustic Evidence and Language Knowledge in Speech Models",
     date: "2027-01-25",
     status: "",
     paper_url: "",
