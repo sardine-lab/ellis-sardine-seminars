@@ -51,7 +51,7 @@ const SEMINARS = [
     date: "2026-11-23",
     status: "",
     paper_url: "https://arxiv.org/pdf/2609.37974",
-    slides_url: "",
+    slides_url: "https://drive.google.com/file/d/1Tke49JRLX__hlQId8dyBmDKd_7hxBWpD/view?usp=sharing",
     video_url: "",
   },
       {
