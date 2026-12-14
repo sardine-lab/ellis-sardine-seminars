@@ -40,7 +40,7 @@ const SEMINARS = [
     title: "Multimodal Reasoning in Diffusion Language Models",
     date: "2026-11-30",
     status: "",
-    paper_url: "https://drive.google.com/file/d/1yXM3tFw9YuwHvHOAj6sk9BoL5l-jrYmM/view?usp=sharing",
+    slides_url: "https://drive.google.com/file/d/1yXM3tFw9YuwHvHOAj6sk9BoL5l-jrYmM/view?usp=sharing",
     video_url: "",
   },
         {
