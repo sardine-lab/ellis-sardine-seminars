@@ -41,7 +41,7 @@ const SEMINARS = [
     date: "2026-11-30",
     status: "",
     slides_url: "https://drive.google.com/file/d/1yXM3tFw9YuwHvHOAj6sk9BoL5l-jrYmM/view?usp=sharing",
-    video_url: "",
+    video_url: "https://drive.google.com/file/d/19Q62-zThZb3CbYyjoybvYdkSStrqjKs8/view?usp=sharing",
   },
         {
     speaker: "Manuel Madeira",
